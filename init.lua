@@ -3,7 +3,7 @@ require("nick.core")
 require("nick.lazy")
 
 -- set colorscheme
-vim.cmd.colorscheme('owly')
+vim.cmd.colorscheme('astigmatism')
 
 -- TODO: maybe put this in owly.nvim colorscheme
 
