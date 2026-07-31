@@ -21,6 +21,11 @@ keymap.set('n', 'gr', vim.lsp.buf.references, {
     desc = "open references in quick list"
 })
 
+-- Pressing 'Space' then 'b' will activate the breadcrumbs
+vim.keymap.set('n', '<Leader>d', function()
+  require('dropbar.api').pick()
+end, { desc = 'Pick dropbar winbar component' })
+
 -- using <Esc> to exit terminal mode (lua config)
 vim.keymap.set('t', '<Esc><Esc>', '<C-\\><C-n>', {
     noremap = true,
