@@ -3,6 +3,6 @@ return {
     "nvim-treesitter/nvim-treesitter",
     "NvChad/nvim-colorizer.lua",
     "mbbill/undotree",
-    "nrawc/astigmatism.nvim",
+    "nrawc/darksand.nvim",
     "kdheepak/lazygit.nvim",
 }
