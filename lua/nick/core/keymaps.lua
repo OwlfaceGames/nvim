@@ -54,6 +54,16 @@ keymap.set("n", "<leader>r", "<cmd>make<CR>", {
     desc = "Run makefile"
 })
 
+-- enable lsp
+keymap.set("n", "<leader>le", "<cmd>lsp enable<CR>", {
+    desc = "Enable lsp"
+})
+
+-- disable lsp
+keymap.set("n", "<leader>ld", "<cmd>lsp disable<CR>", {
+    desc = "Disable lsp"
+})
+
 -- open terminal
 keymap.set("n", "<leader>t", ":term<CR>", { desc = "open a terminal"})
 
