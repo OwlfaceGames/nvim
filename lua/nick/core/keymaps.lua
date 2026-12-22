@@ -49,6 +49,11 @@ keymap.set("n", "<leader>sx", "<cmd>close<CR>", {
     desc = "Close current split"
 })
 
+-- run makefile
+keymap.set("n", "<leader>r", "<cmd>make<CR>", {
+    desc = "Run makefile"
+})
+
 -- open terminal
 keymap.set("n", "<leader>t", ":term<CR>", { desc = "open a terminal"})
 
