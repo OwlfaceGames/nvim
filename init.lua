@@ -4,8 +4,11 @@ require("nick.lazy")
 
 -- set colorscheme
 vim.cmd.colorscheme('darksand')
+vim.api.nvim_set_hl(0, "Normal", { bg = "#042328" })
+vim.api.nvim_set_hl(0, "Comment", { fg = "#52b25b" })
 
 -- TODO: maybe put this in owly.nvim colorscheme
+-- NOTE: this si
 
 -- stop odin from being modifiable
 vim.api.nvim_create_autocmd("BufRead", {
