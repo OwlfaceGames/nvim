@@ -5,4 +5,5 @@ return {
     "mbbill/undotree",
     "nrawc/darksand.nvim",
     "kdheepak/lazygit.nvim",
+    "motaz-shokry/gruvbox.nvim",
 }
