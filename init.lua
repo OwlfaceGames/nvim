@@ -4,8 +4,17 @@ require("nick.lazy")
 
 -- set colorscheme
 vim.cmd.colorscheme('darksand')
+
+
+
+
+-- Override the Visual selection highlight
 vim.api.nvim_set_hl(0, "Normal", { bg = "#042328" })
 vim.api.nvim_set_hl(0, "Comment", { fg = "#52b25b" })
+vim.api.nvim_set_hl(0, "Visual", {
+  bg = "#000099", -- Background color (hex)
+  fg = "#999999", -- Text color (optional; omit to keep syntax colors)
+})
 
 -- TODO: maybe put this in owly.nvim colorscheme
 -- NOTE: this si
