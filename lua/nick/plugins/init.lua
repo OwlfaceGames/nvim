@@ -6,4 +6,5 @@ return {
     "nrawc/darksand.nvim",
     "kdheepak/lazygit.nvim",
     "motaz-shokry/gruvbox.nvim",
+    "nrawc/greensands.nvim"
 }
