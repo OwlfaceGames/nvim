@@ -8,7 +8,8 @@ require("nick.lazy")
 vim.cmd.colorscheme('greensands')
 
 -- TODO: maybe put this in owly.nvim colorscheme
--- NOTE: this si
+-- NOTE: this is a test
+-- ERROR: this is a test
 
 -- stop odin from being modifiable
 vim.api.nvim_create_autocmd("BufRead", {
